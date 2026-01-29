@@ -1,0 +1,4 @@
+App.js
+package.json
+app.json
+eas.json
